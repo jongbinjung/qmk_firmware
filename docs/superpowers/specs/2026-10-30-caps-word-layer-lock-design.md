@@ -242,3 +242,9 @@ speed and mode keys stay usable on a locked Fn layer. The readme gained a
 states that this board is the v2 revision; the earlier advice to pick the
 variant from the USB device version was wrong, since that number comes from
 the flashed firmware.
+
+## Addendum, 2026-12-10: lock key moved
+
+Section 1 is superseded. `QK_LLCK` now sits on the bottom-left corner key
+instead of Space, and SYS_FN can no longer be locked. See
+`2026-12-10-lock-key-corner-design.md`.

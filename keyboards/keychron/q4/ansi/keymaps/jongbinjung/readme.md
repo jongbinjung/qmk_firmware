@@ -75,7 +75,7 @@ nothing on that layer.
 +-------+------+------+-------------------------------------+-------+------+------+-------+
 ```
 
-### MAC_FN: hold Fn1 on the Mac base (Space locks)
+### MAC_FN: hold Fn1 on the Mac base (corner Ctrl locks)
 ```
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----------+
 |  `  | Bri-| Bri+|  x  |  x  |  x  |  x  | |<< | >|| | >>| | Mute| Vol-| Vol+|           |
@@ -90,12 +90,12 @@ nothing on that layer.
 |             | Vol-| Vol+| Mute|     |     |     | Left| Down| Rght| Del |               |
 |             |     |     |     |     |     |     |     |     |     |     |               |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
-|       |      |      |                 LOCK                |       |      | SYS  |       |
+|  LOCK |      |      |                                     |       |      | SYS  |       |
 |       |      |      |                                     |       |      |      |       |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
 ```
 
-### WIN_FN: hold Fn1 on the Windows base (Space locks)
+### WIN_FN: hold Fn1 on the Windows base (corner Ctrl locks)
 ```
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----------+
 |  `  | Bri-| Bri+|  x  |  x  |  x  |  x  | |<< | >|| | >>| | Mute| Vol-| Vol+|           |
@@ -110,12 +110,12 @@ nothing on that layer.
 |             | Vol-| Vol+| Mute|     |     |     | Left| Down| Rght| Del |               |
 |             |     |     |     |     |     |     |     |     |     |     |               |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
-|       |      |      |                 LOCK                |       |      | SYS  |       |
+|  LOCK |      |      |                                     |       |      | SYS  |       |
 |       |      |      |                                     |       |      |      |       |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
 ```
 
-### SHR_FN: hold Fn2 (Space locks) — keyboard settings + mouse
+### SHR_FN: hold Fn2 (corner Ctrl locks) — keyboard settings + mouse
 ```
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----------+
 |  ~  |  F1 |  F2 |  F3 |  F4 |  F5 |  F6 |  F7 |  F8 |  F9 | F10 | F11 | F12 |           |
@@ -130,7 +130,7 @@ nothing on that layer.
 |             |     |     |     |     | NKRO| WhDn| Slow| Med | Fast|     |               |
 |             |     |     |     |     |     |     |     |     |     |     |               |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
-|       |      |      |                 LOCK                |       | SYS  |      |       |
+|  LOCK |      |      |                                     |       | SYS  |      |       |
 |       |      |      |                                     |       |      |      |       |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
 ```
@@ -150,12 +150,12 @@ nothing on that layer.
 |             |     |     |     |     |     |     |     |     |     |     |               |
 |             |     |     |     |     |     |     |     |     |     |     |               |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
-|       |      |      |                                     |       |      |      |  BOOT |
+|   x   |      |      |                                     |       |      |      |  BOOT |
 |       |      |      |                                     |       |      |      |       |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
 ```
 
-### NUMPAD: hold Tab (Space locks)
+### NUMPAD: hold Tab (corner Ctrl locks)
 ```
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----------+
 | Esc |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  9  |  0  |     |     |           |
@@ -170,12 +170,12 @@ nothing on that layer.
 |             | Vol-| Vol+| Mute|     |     |  0  |  0  |  ,  |  .  |     |               |
 |             |     |     |     |     |     |     |     |     |     |     |               |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
-|       |      |      |                 LOCK                |       |      |      |       |
+|  LOCK |      |      |                                     |       |      |      |       |
 |       |      |      |                                     |       |      |      |       |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
 ```
 
-### FNPAD: hold grave, Mac base only (Space locks)
+### FNPAD: hold grave, Mac base only (corner Ctrl locks)
 ```
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----------+
 |     |  F1 |  F2 |  F3 |  F4 |  F5 |  F6 |  F7 |  F8 |  F9 | F10 | F11 | F12 |           |
@@ -190,12 +190,12 @@ nothing on that layer.
 |             |     |     |     |     |     |     |     |     |     |     |               |
 |             |     |     |     |     |     |     |     |     |     |     |               |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
-|       |      |      |                 LOCK                |       |      |      |       |
+|  LOCK |      |      |                                     |       |      |      |       |
 |       |      |      |                                     |       |      |      |       |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
 ```
 
-### HHKB_FN: hold Fn3 (Space locks)
+### HHKB_FN: hold Fn3 (corner Ctrl locks)
 ```
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----------+
 | Esc |  F1 |  F2 |  F3 |  F4 |  F5 |  F6 |  F7 |  F8 |  F9 | F10 | F11 | F12 |    Del    |
@@ -210,7 +210,7 @@ nothing on that layer.
 |             |  x  | Del |  x  |  x  |  x  | PgDn|  x  | End | PgDn| Down|               |
 |             |     |     |     |     |     |     |     |     |     |     |               |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
-|  Ctrl | Opt  | Cmd  |                 LOCK                |  Cmd  |      |      |       |
+|  LOCK | Opt  | Cmd  |                                     |  Cmd  |      |      |       |
 |       |      |      |                                     |       |      |      |       |
 +-------+------+------+-------------------------------------+-------+------+------+-------+
 ```
@@ -244,15 +244,26 @@ in normal mode; Esc tap locks VI, or leaves visual mode if it is on.
 
 ### Layer Lock
 
-- Hold a layer key for at least 200 ms, then tap **Space**. Release the layer
-  key; the layer stays on and its activator key lights amber.
-- Tap Space again to unlock. Fn1, Fn2 and Fn3 layers also unlock when you tap
-  the Fn key again.
-- NUMPAD (Tab) and FNPAD (grave) only unlock via Space or the idle timeout,
-  because Tab and grave keep typing their normal characters while locked.
+- The lock key is the **bottom-left corner key** (Ctrl on the base layers,
+  `LOCK` in the diagrams). Hold a layer key for at least 200 ms, then tap the
+  corner key. Release the layer key; the layer stays on and its activator key
+  lights amber.
+- Tap the corner key again to unlock. Fn1, Fn2 and Fn3 layers also unlock when
+  you tap the Fn key again.
+- NUMPAD (Tab) and FNPAD (grave) only unlock via the corner key or the idle
+  timeout, because Tab and grave keep typing their normal characters while
+  locked.
 - Any locked layer unlocks by itself after 60 seconds without a keypress.
-- Tapping Space too quickly after the layer key resolves the layer key as a
-  tap (you get a Tab, a grave, or a space) instead of locking.
+- Tapping the corner key too quickly after Tab or grave resolves the layer key
+  as a tap (you get a Tab or a grave, plus a harmless Ctrl tap) instead of
+  locking.
+- Space is untouched on these layers: on a locked layer a tap types a space
+  and a hold still gives VI. The corner key is not Ctrl while one of them is
+  active; Esc/Ctrl and Enter/Ctrl still are.
+- VI is the exception. Its corner key stays Ctrl, and it locks with Space+Esc
+  (see below).
+- SYS_FN (Fn1+Fn2) cannot be locked: its corner key is dead, so the bootloader
+  key never stays armed.
 - On a locked Fn2 the Q–T and A–G keys are RGB controls. The RGB toggle (Tab)
   is ignored while locked, so a stray Tab cannot turn the lights off; hue,
   brightness, speed and mode still work. Unlock first if you really want to
@@ -314,13 +325,14 @@ it (the space bar lights amber). Everything below assumes VI is active.
   (the same cluster as Fn1).
 - Hold grave (Mac base): F4/F5/F6 on U/I/O and F1/F2/F3 on J/K/L, with F1 to
   F12 on the number row.
-- Lock either one with Space when entering a lot of numbers.
+- Lock either one with the corner Ctrl key when entering a lot of numbers;
+  Space keeps typing spaces while locked.
 
 ### Mouse keys
 
 - Hold Fn2: H/J/K/L move the pointer, U and N scroll up and down, I is left
   click, O middle, P right. Hold M, `,` or `.` while moving for slow, medium
-  or fast speed. Lock with Space for longer mouse work.
+  or fast speed. Lock with the corner Ctrl key for longer mouse work.
 
 ### Lighting
 

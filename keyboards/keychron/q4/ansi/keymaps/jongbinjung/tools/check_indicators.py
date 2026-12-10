@@ -113,7 +113,14 @@ def main():
     sysfn = lit_map(layers, "SYS_FN", "MAC_BASE")
     shr = lit_map(layers, "SHR_FN", "MAC_BASE")
     macfn = lit_map(layers, "MAC_FN", "MAC_BASE")
+    locks = {n: lit_map(layers, n, "MAC_BASE")
+             for n in ["MAC_FN", "WIN_FN", "SHR_FN", "NUMPAD", "FNPAD", "HHKB_FN"]}
     expect = [
+        (all(m.get("LCtl") == "amber" and "Spc" not in m for m in locks.values()),
+         "Lockable layers light the corner key (LCtl) amber and leave Space dark"),
+        ("LCtl" not in vi and "Spc" not in vi, "VI leaves the corner key and Space dark"),
+        (norm(layers[NAMES.index("SYS_FN")][LABELS.index("LCtl")]) == "KC_NO",
+         "SYS_FN corner key is KC_NO (no fall-through to LOCK, so SYS_FN cannot lock)"),
         (vi.get("I") == "amber", "VI lights I amber (the unlock key)"),
         (not {"U", "W", "B"} & hhkb.keys(), "HHKB_FN leaves U W B dark"),
         ("N" not in fnpad, "FNPAD leaves N dark"),

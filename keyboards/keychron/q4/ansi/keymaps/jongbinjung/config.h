@@ -28,8 +28,9 @@
 // https://docs.qmk.fm/tap_hold#hold-on-other-key-press
 #define HOLD_ON_OTHER_KEY_PRESS_PER_KEY
 
-// Layer Lock (QK_LLCK on the space position of every held layer). Auto-unlock
-// after a minute idle so a forgotten lock does not surprise you later.
+// Layer Lock (QK_LLCK on the bottom-left corner key of every held layer except
+// VI). Auto-unlock after a minute idle so a forgotten lock does not surprise
+// you later.
 // https://docs.qmk.fm/features/layer_lock
 #define LAYER_LOCK_IDLE_TIMEOUT 60000
 
