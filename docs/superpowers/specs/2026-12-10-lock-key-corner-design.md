@@ -62,7 +62,7 @@ and HHKB_FN. Consequences:
 - **Missed lock:** if Tab or grave is released inside the tapping term, the
   layer key resolves as a tap and the corner key is a plain Ctrl tap. This is
   expected from QMK's default (lazy) layer-tap handling and is milder than the
-  stray space the old placement produced. Not yet confirmed on the device.
+  stray space the old placement produced. Confirmed on the device 2026-12-10.
 
 ### SYS_FN guard
 
@@ -77,7 +77,8 @@ gives a momentary SYS_FN, as before.
 HHKB_FN is the only layer above VI in the layer order. With HHKB_FN held or
 locked, holding Space turns VI on underneath it, where it is mostly hidden by
 HHKB_FN's `KC_NO` keys. An Esc tap in that state locks VI, which shows once
-HHKB_FN is released (space bar amber). Harmless; left as is.
+HHKB_FN is released (space bar amber). Harmless; left as is. Seen on the
+device 2026-12-10.
 
 ### Indicators
 
@@ -109,7 +110,7 @@ No code change. The lighting is derived from the keymap:
 - `qmk compile` for `keychron/q4/ansi/v2` and `v1`: both build, no warnings
   (v2 48,144 bytes, v1 48,220 bytes, same as before the change).
 - Checker passes, including the three new assertions.
-- On device (user, not yet done):
+- On device (user, flashed v2 and confirmed 2026-12-10):
   1. Hold Tab 300 ms, tap the corner key, release Tab: NUMPAD persists, Tab
      LED amber. Tap Space: types a space, NUMPAD stays. Tap the corner key:
      back to base.
