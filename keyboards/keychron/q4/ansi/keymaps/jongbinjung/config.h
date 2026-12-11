@@ -40,3 +40,6 @@
 // shift's Space Cadet tap types a stray ")".
 // https://docs.qmk.fm/features/caps_word
 #define BOTH_SHIFTS_TURNS_ON_CAPS_WORD
+
+// Turn off RGB Matrix effects while the host is suspended.
+#define RGB_MATRIX_SLEEP
